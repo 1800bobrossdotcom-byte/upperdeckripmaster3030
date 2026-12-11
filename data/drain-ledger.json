@@ -1,7 +1,7 @@
 {
  "version": 1,
- "opened": 397,
- "updatedAt": "2026-12-11T16:43:48.725Z",
+ "opened": 398,
+ "updatedAt": "2026-12-11T17:40:33.822Z",
  "entries": [
   {
    "chain": "base",
@@ -27623,6 +27623,39 @@
      "spender is an EOA, not a contract",
      "no approvals in the day-earlier sample",
      "FUNNEL: 42/55 approvers drained, 42/42 to ONE address"
+    ]
+   },
+   "revisits": []
+  },
+  {
+   "chain": "ethereum",
+   "spender": "0x68a76de2de561346f2c5358ef83c5ffa4bc6749b",
+   "openedAt": "2026-12-11T17:40:32.935Z",
+   "openedBlock": 26608528,
+   "flag": {
+    "score": 105,
+    "approvers": 76,
+    "unlimited": 34,
+    "forAll": 8,
+    "tokens": 2,
+    "codeSize": 4934,
+    "isContract": true,
+    "priorHits": 0,
+    "sweep": {
+     "checked": 76,
+     "movedOut": 70,
+     "transfers": 1340,
+     "topDestination": "0x68a76de2de561346f2c5358ef83c5ffa4bc6749b",
+     "topDestinationCount": 243,
+     "distinctDestinations": 4
+    },
+    "reasons": [
+     "76 distinct approvers",
+     "50% unlimited",
+     "8 setApprovalForAll(true)",
+     "burst: 76 in 121 blocks",
+     "no approvals in the day-earlier sample",
+     "outflow fans out (4 destinations) — router-shaped"
     ]
    },
    "revisits": []
