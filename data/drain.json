@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:39:32.922Z",
+ "generatedAt": "2026-12-16T23:39:56.145Z",
  "allowlist": [
   "Permit2 (Uniswap)",
   "UniversalRouter (Uniswap)",
@@ -20,565 +20,587 @@
  ],
  "chains": {
   "ethereum": {
-   "head": 26645931,
-   "from": 26645811,
-   "events": 3996,
+   "head": 26646231,
+   "from": 26646111,
+   "events": 4334,
    "missed": 0,
-   "spenders": 475,
+   "spenders": 502,
    "rows": [
     {
      "spender": "0xdfa8ead9129d2053f307e9370570a33118619ea0",
-     "approvers": 14,
-     "events": 14,
-     "unlimited": 14,
+     "approvers": 36,
+     "events": 36,
+     "unlimited": 36,
      "forAll": 0,
      "tokens": 1,
      "blocks": [
-      26645816,
-      26645927
+      26646111,
+      26646123
      ],
      "isContract": true,
      "codeSize": 2596,
      "priorHits": 0,
      "priorChecked": true,
-     "sweep": null,
-     "score": 68,
-     "reasons": [
-      "14 distinct approvers",
-      "100% unlimited",
-      "no approvals in the day-earlier sample"
-     ]
-    },
-    {
-     "spender": "0x1e0049783f008a0085193e00003d00cd54003c71",
-     "approvers": 30,
-     "events": 36,
-     "unlimited": 4,
-     "forAll": 27,
-     "tokens": 17,
-     "blocks": [
-      26645823,
-      26645931
-     ],
-     "isContract": true,
-     "codeSize": 3190,
-     "priorHits": 240,
-     "priorChecked": true,
      "sweep": {
-      "checked": 30,
-      "movedOut": 8,
-      "transfers": 27,
-      "topDestination": "0x0000a26b00c1f0df003000390027140000faa719",
-      "topDestinationCount": 6,
-      "distinctDestinations": 14
+      "checked": 36,
+      "movedOut": 36,
+      "transfers": 38,
+      "topDestination": "0xdfa8ead9129d2053f307e9370570a33118619ea0",
+      "topDestinationCount": 36,
+      "distinctDestinations": 3
      },
-     "score": 35,
+     "score": 158,
      "reasons": [
-      "30 distinct approvers",
-      "86% unlimited",
-      "27 setApprovalForAll(true)",
-      "ESTABLISHED — 240 approvals a day earlier",
-      "no outflow yet (8/30 moved)"
-     ]
-    },
-    {
-     "spender": "0x4313c378cc91ea583c91387b9216e2c03096b27f",
-     "approvers": 14,
-     "events": 19,
-     "unlimited": 0,
-     "forAll": 0,
-     "tokens": 6,
-     "blocks": [
-      26645811,
-      26645927
-     ],
-     "isContract": true,
-     "codeSize": 2227,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 31,
-     "reasons": [
-      "14 distinct approvers",
-      "6 tokens",
-      "history unread"
+      "36 distinct approvers",
+      "100% unlimited",
+      "burst: 36 in 13 blocks",
+      "no approvals in the day-earlier sample",
+      "FUNNEL: 36/36 approvers drained, 36/38 to ONE address"
      ]
     },
     {
      "spender": "0x777777777777aec03fd955926dbf81597e66834c",
-     "approvers": 111,
-     "events": 231,
+     "approvers": 108,
+     "events": 221,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 5,
+     "tokens": 4,
      "blocks": [
-      26645811,
-      26645931
+      26646111,
+      26646231
      ],
      "isContract": true,
      "codeSize": 15118,
-     "priorHits": 544,
+     "priorHits": 465,
      "priorChecked": true,
      "sweep": {
-      "checked": 111,
-      "movedOut": 111,
-      "transfers": 312,
+      "checked": 108,
+      "movedOut": 108,
+      "transfers": 314,
       "topDestination": "0x4337ff05c84b9a80ea0a78dbe7b8e102f66d4c08",
-      "topDestinationCount": 145,
-      "distinctDestinations": 148
+      "topDestinationCount": 147,
+      "distinctDestinations": 139
      },
      "score": 21,
      "reasons": [
-      "111 distinct approvers",
-      "burst: 111 in 121 blocks",
-      "5 tokens",
-      "ESTABLISHED — 544 approvals a day earlier",
-      "outflow fans out (148 destinations) — router-shaped"
+      "108 distinct approvers",
+      "burst: 108 in 121 blocks",
+      "4 tokens",
+      "ESTABLISHED — 465 approvals a day earlier",
+      "outflow fans out (139 destinations) — router-shaped"
      ]
     },
     {
      "spender": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
-     "approvers": 100,
-     "events": 137,
-     "unlimited": 0,
+     "approvers": 87,
+     "events": 135,
+     "unlimited": 2,
      "forAll": 0,
-     "tokens": 5,
+     "tokens": 6,
      "blocks": [
-      26645812,
-      26645931
+      26646113,
+      26646230
      ],
      "isContract": true,
      "codeSize": 8628,
-     "priorHits": 349,
-     "priorChecked": true,
-     "sweep": {
-      "checked": 100,
-      "movedOut": 99,
-      "transfers": 337,
-      "topDestination": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
-      "topDestinationCount": 131,
-      "distinctDestinations": 88
-     },
-     "score": 21,
-     "reasons": [
-      "100 distinct approvers",
-      "burst: 100 in 120 blocks",
-      "5 tokens",
-      "ESTABLISHED — 349 approvals a day earlier",
-      "outflow fans out (88 destinations) — router-shaped"
-     ]
-    },
-    {
-     "spender": "0x1a1c87d9a6f55d3bbb064bff1059ad37b6bdc097",
-     "approvers": 14,
-     "events": 17,
-     "unlimited": 17,
-     "forAll": 0,
-     "tokens": 9,
-     "blocks": [
-      26645819,
-      26645924
-     ],
-     "isContract": false,
-     "codeSize": 0,
-     "priorHits": 29,
+     "priorHits": 333,
      "priorChecked": true,
      "sweep": null,
      "score": 21,
      "reasons": [
-      "14 distinct approvers",
-      "100% unlimited",
-      "spender is an EOA, not a contract",
-      "9 tokens",
-      "ESTABLISHED — 29 approvals a day earlier"
-     ]
-    },
-    {
-     "spender": "0xee39678386f5bfc68df2c65656ec8e23f60063b5",
-     "approvers": 20,
-     "events": 20,
-     "unlimited": 20,
-     "forAll": 0,
-     "tokens": 2,
-     "blocks": [
-      26645822,
-      26645925
-     ],
-     "isContract": true,
-     "codeSize": 122,
-     "priorHits": 36,
-     "priorChecked": true,
-     "sweep": null,
-     "score": 13,
-     "reasons": [
-      "20 distinct approvers",
-      "100% unlimited",
-      "tiny contract (122B)",
-      "ESTABLISHED — 36 approvals a day earlier"
-     ]
-    },
-    {
-     "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
-     "approvers": 40,
-     "events": 52,
-     "unlimited": 29,
-     "forAll": 0,
-     "tokens": 19,
-     "blocks": [
-      26645811,
-      26645929
-     ],
-     "isContract": true,
-     "codeSize": 2133,
-     "priorHits": 111,
-     "priorChecked": true,
-     "sweep": {
-      "checked": 40,
-      "movedOut": 38,
-      "transfers": 196,
-      "topDestination": "0x6474195f597dfc71856273f244620becde5e3af3",
-      "topDestinationCount": 24,
-      "distinctDestinations": 82
-     },
-     "score": 7,
-     "reasons": [
-      "40 distinct approvers",
-      "56% unlimited",
-      "ESTABLISHED — 111 approvals a day earlier",
-      "outflow fans out (82 destinations) — router-shaped"
+      "87 distinct approvers",
+      "burst: 87 in 118 blocks",
+      "6 tokens",
+      "ESTABLISHED — 333 approvals a day earlier"
      ]
     },
     {
      "spender": "0x69460570c93f9de5e2edbc3052bf10125f0ca22d",
-     "approvers": 25,
-     "events": 31,
-     "unlimited": 3,
+     "approvers": 29,
+     "events": 32,
+     "unlimited": 1,
      "forAll": 0,
-     "tokens": 11,
+     "tokens": 8,
      "blocks": [
-      26645812,
-      26645931
+      26646113,
+      26646228
      ],
      "isContract": true,
      "codeSize": 5208,
-     "priorHits": 59,
+     "priorHits": 93,
      "priorChecked": true,
      "sweep": {
-      "checked": 25,
-      "movedOut": 22,
-      "transfers": 48,
+      "checked": 29,
+      "movedOut": 26,
+      "transfers": 129,
       "topDestination": "0x69460570c93f9de5e2edbc3052bf10125f0ca22d",
-      "topDestinationCount": 25,
-      "distinctDestinations": 15
+      "topDestinationCount": 31,
+      "distinctDestinations": 29
      },
      "score": 1,
      "reasons": [
-      "25 distinct approvers",
-      "11 tokens",
-      "ESTABLISHED — 59 approvals a day earlier",
-      "outflow fans out (15 destinations) — router-shaped"
-     ]
-    },
-    {
-     "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
-     "approvers": 44,
-     "events": 202,
-     "unlimited": 30,
-     "forAll": 0,
-     "tokens": 49,
-     "blocks": [
-      26645811,
-      26645931
-     ],
-     "isContract": true,
-     "codeSize": 1009,
-     "priorHits": 667,
-     "priorChecked": true,
-     "sweep": {
-      "checked": 44,
-      "movedOut": 43,
-      "transfers": 968,
-      "topDestination": "0xd2666ef1f105e504034cf87af517a121c59f46f4",
-      "topDestinationCount": 72,
-      "distinctDestinations": 294
-     },
-     "score": 0,
-     "reasons": [
-      "44 distinct approvers",
-      "49 tokens — router-like spread",
-      "ESTABLISHED — 667 approvals a day earlier",
-      "outflow fans out (294 destinations) — router-shaped"
-     ]
-    },
-    {
-     "spender": "0x836b336fca26913176efc45a5a6e5e72cd7bd13b",
-     "approvers": 31,
-     "events": 48,
-     "unlimited": 0,
-     "forAll": 0,
-     "tokens": 18,
-     "blocks": [
-      26645811,
-      26645926
-     ],
-     "isContract": true,
-     "codeSize": 21998,
-     "priorHits": 122,
-     "priorChecked": true,
-     "sweep": null,
-     "score": 0,
-     "reasons": [
-      "31 distinct approvers",
-      "ESTABLISHED — 122 approvals a day earlier"
-     ]
-    },
-    {
-     "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
-     "approvers": 30,
-     "events": 46,
-     "unlimited": 2,
-     "forAll": 0,
-     "tokens": 17,
-     "blocks": [
-      26645819,
-      26645929
-     ],
-     "isContract": true,
-     "codeSize": 5176,
-     "priorHits": 165,
-     "priorChecked": true,
-     "sweep": {
-      "checked": 30,
-      "movedOut": 30,
-      "transfers": 83,
-      "topDestination": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
-      "topDestinationCount": 34,
-      "distinctDestinations": 29
-     },
-     "score": 0,
-     "reasons": [
-      "30 distinct approvers",
-      "ESTABLISHED — 165 approvals a day earlier",
+      "29 distinct approvers",
+      "8 tokens",
+      "ESTABLISHED — 93 approvals a day earlier",
       "outflow fans out (29 destinations) — router-shaped"
      ]
     },
     {
-     "spender": "0x5567954cd026cebfe486062cb75848e0f1c12e58",
-     "approvers": 30,
-     "events": 45,
-     "unlimited": 3,
-     "forAll": 0,
-     "tokens": 20,
+     "spender": "0x1e0049783f008a0085193e00003d00cd54003c71",
+     "approvers": 41,
+     "events": 122,
+     "unlimited": 5,
+     "forAll": 39,
+     "tokens": 92,
      "blocks": [
-      26645820,
-      26645923
+      26646115,
+      26646226
      ],
      "isContract": true,
-     "codeSize": 13884,
-     "priorHits": 141,
+     "codeSize": 3190,
+     "priorHits": 421,
      "priorChecked": true,
      "sweep": {
-      "checked": 30,
-      "movedOut": 29,
-      "transfers": 87,
-      "topDestination": "0x0729e2a4716d9f7dd17858d5d504426d228697f7",
-      "topDestinationCount": 31,
-      "distinctDestinations": 21
+      "checked": 41,
+      "movedOut": 21,
+      "transfers": 114,
+      "topDestination": "0x75774eaee5e08e069bf43a0d44ea4665467c911f",
+      "topDestinationCount": 17,
+      "distinctDestinations": 29
      },
      "score": 0,
      "reasons": [
-      "30 distinct approvers",
-      "ESTABLISHED — 141 approvals a day earlier",
-      "outflow fans out (21 destinations) — router-shaped"
+      "41 distinct approvers",
+      "39 setApprovalForAll(true)",
+      "92 tokens — router-like spread",
+      "ESTABLISHED — 421 approvals a day earlier",
+      "outflow fans out (29 destinations) — router-shaped"
      ]
     },
     {
-     "spender": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
-     "approvers": 22,
-     "events": 38,
-     "unlimited": 3,
+     "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+     "approvers": 35,
+     "events": 164,
+     "unlimited": 34,
      "forAll": 0,
-     "tokens": 8,
+     "tokens": 48,
      "blocks": [
-      26645812,
-      26645929
+      26646113,
+      26646231
      ],
      "isContract": true,
-     "codeSize": 2400,
-     "priorHits": 82,
+     "codeSize": 1009,
+     "priorHits": 571,
      "priorChecked": true,
      "sweep": {
-      "checked": 22,
-      "movedOut": 21,
-      "transfers": 90,
-      "topDestination": "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
-      "topDestinationCount": 9,
-      "distinctDestinations": 44
+      "checked": 35,
+      "movedOut": 32,
+      "transfers": 724,
+      "topDestination": "0x0729e2a4716d9f7dd17858d5d504426d228697f7",
+      "topDestinationCount": 74,
+      "distinctDestinations": 234
      },
      "score": 0,
      "reasons": [
-      "22 distinct approvers",
-      "8 tokens",
-      "ESTABLISHED — 82 approvals a day earlier",
-      "outflow fans out (44 destinations) — router-shaped"
+      "35 distinct approvers",
+      "48 tokens — router-like spread",
+      "ESTABLISHED — 571 approvals a day earlier",
+      "outflow fans out (234 destinations) — router-shaped"
+     ]
+    },
+    {
+     "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+     "approvers": 28,
+     "events": 68,
+     "unlimited": 23,
+     "forAll": 0,
+     "tokens": 25,
+     "blocks": [
+      26646113,
+      26646231
+     ],
+     "isContract": true,
+     "codeSize": 5176,
+     "priorHits": 166,
+     "priorChecked": true,
+     "sweep": {
+      "checked": 28,
+      "movedOut": 28,
+      "transfers": 191,
+      "topDestination": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "topDestinationCount": 50,
+      "distinctDestinations": 37
+     },
+     "score": 0,
+     "reasons": [
+      "28 distinct approvers",
+      "25 tokens — router-like spread",
+      "ESTABLISHED — 166 approvals a day earlier",
+      "outflow fans out (37 destinations) — router-shaped"
+     ]
+    },
+    {
+     "spender": "0x5567954cd026cebfe486062cb75848e0f1c12e58",
+     "approvers": 24,
+     "events": 34,
+     "unlimited": 2,
+     "forAll": 0,
+     "tokens": 20,
+     "blocks": [
+      26646113,
+      26646226
+     ],
+     "isContract": true,
+     "codeSize": 13884,
+     "priorHits": 154,
+     "priorChecked": true,
+     "sweep": {
+      "checked": 24,
+      "movedOut": 23,
+      "transfers": 96,
+      "topDestination": "0x0729e2a4716d9f7dd17858d5d504426d228697f7",
+      "topDestinationCount": 25,
+      "distinctDestinations": 16
+     },
+     "score": 0,
+     "reasons": [
+      "24 distinct approvers",
+      "ESTABLISHED — 154 approvals a day earlier",
+      "outflow fans out (16 destinations) — router-shaped"
      ]
     },
     {
      "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
      "approvers": 22,
      "events": 49,
-     "unlimited": 3,
+     "unlimited": 8,
      "forAll": 0,
-     "tokens": 8,
+     "tokens": 10,
      "blocks": [
-      26645812,
-      26645927
+      26646118,
+      26646224
      ],
      "isContract": true,
      "codeSize": 15623,
-     "priorHits": 140,
+     "priorHits": 122,
      "priorChecked": true,
-     "sweep": null,
+     "sweep": {
+      "checked": 22,
+      "movedOut": 21,
+      "transfers": 275,
+      "topDestination": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "topDestinationCount": 38,
+      "distinctDestinations": 97
+     },
      "score": 0,
      "reasons": [
       "22 distinct approvers",
-      "8 tokens",
-      "ESTABLISHED — 140 approvals a day earlier"
+      "10 tokens",
+      "ESTABLISHED — 122 approvals a day earlier",
+      "outflow fans out (97 destinations) — router-shaped"
      ]
     },
     {
      "spender": "0x0439e60f02a8900a951603950d8d4527f400c3f1",
-     "approvers": 22,
-     "events": 24,
+     "approvers": 19,
+     "events": 35,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 4,
+     "tokens": 15,
      "blocks": [
-      26645816,
-      26645931
+      26646113,
+      26646226
      ],
      "isContract": true,
      "codeSize": 6000,
-     "priorHits": 52,
+     "priorHits": 63,
+     "priorChecked": true,
+     "sweep": {
+      "checked": 19,
+      "movedOut": 19,
+      "transfers": 39,
+      "topDestination": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+      "topDestinationCount": 30,
+      "distinctDestinations": 9
+     },
+     "score": 0,
+     "reasons": [
+      "19 distinct approvers",
+      "ESTABLISHED — 63 approvals a day earlier",
+      "outflow fans out (9 destinations) — router-shaped"
+     ]
+    },
+    {
+     "spender": "0x337685fdab40d39bd02028545a4ffa7d287cc3e2",
+     "approvers": 19,
+     "events": 39,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 6,
+     "blocks": [
+      26646113,
+      26646230
+     ],
+     "isContract": true,
+     "codeSize": 8840,
+     "priorHits": 40,
      "priorChecked": true,
      "sweep": null,
      "score": 0,
      "reasons": [
-      "22 distinct approvers",
-      "4 tokens",
-      "ESTABLISHED — 52 approvals a day earlier"
+      "19 distinct approvers",
+      "6 tokens",
+      "ESTABLISHED — 40 approvals a day earlier"
+     ]
+    },
+    {
+     "spender": "0x836b336fca26913176efc45a5a6e5e72cd7bd13b",
+     "approvers": 19,
+     "events": 24,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 10,
+     "blocks": [
+      26646126,
+      26646230
+     ],
+     "isContract": true,
+     "codeSize": 21998,
+     "priorHits": 92,
+     "priorChecked": true,
+     "sweep": null,
+     "score": 0,
+     "reasons": [
+      "19 distinct approvers",
+      "10 tokens",
+      "ESTABLISHED — 92 approvals a day earlier"
+     ]
+    },
+    {
+     "spender": "0x4313c378cc91ea583c91387b9216e2c03096b27f",
+     "approvers": 19,
+     "events": 37,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 9,
+     "blocks": [
+      26646145,
+      26646225
+     ],
+     "isContract": true,
+     "codeSize": 2227,
+     "priorHits": 102,
+     "priorChecked": true,
+     "sweep": null,
+     "score": 0,
+     "reasons": [
+      "19 distinct approvers",
+      "9 tokens",
+      "ESTABLISHED — 102 approvals a day earlier"
+     ]
+    },
+    {
+     "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+     "approvers": 18,
+     "events": 21,
+     "unlimited": 10,
+     "forAll": 0,
+     "tokens": 10,
+     "blocks": [
+      26646111,
+      26646230
+     ],
+     "isContract": true,
+     "codeSize": 2133,
+     "priorHits": 132,
+     "priorChecked": true,
+     "sweep": null,
+     "score": 0,
+     "reasons": [
+      "18 distinct approvers",
+      "10 tokens",
+      "ESTABLISHED — 132 approvals a day earlier"
+     ]
+    },
+    {
+     "spender": "0x2cc0c7981d846b9f2a16276556f6e8cb52bfb633",
+     "approvers": 18,
+     "events": 27,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 7,
+     "blocks": [
+      26646113,
+      26646230
+     ],
+     "isContract": true,
+     "codeSize": 144,
+     "priorHits": 60,
+     "priorChecked": true,
+     "sweep": null,
+     "score": 0,
+     "reasons": [
+      "18 distinct approvers",
+      "tiny contract (144B)",
+      "7 tokens",
+      "ESTABLISHED — 60 approvals a day earlier"
      ]
     },
     {
      "spender": "0xc1d13492285eb664951e201bf7c80c7c6318a1b5",
-     "approvers": 21,
-     "events": 22,
+     "approvers": 18,
+     "events": 19,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 3,
+     "tokens": 2,
      "blocks": [
-      26645828,
-      26645927
+      26646128,
+      26646228
      ],
      "isContract": true,
      "codeSize": 4635,
-     "priorHits": 72,
+     "priorHits": 57,
      "priorChecked": true,
      "sweep": null,
      "score": 0,
      "reasons": [
-      "21 distinct approvers",
-      "3 tokens",
-      "ESTABLISHED — 72 approvals a day earlier"
+      "18 distinct approvers",
+      "ESTABLISHED — 57 approvals a day earlier"
      ]
     },
     {
-     "spender": "0x02e5be68d46dac0b524905bff209cf47ee6db2a9",
-     "approvers": 16,
-     "events": 28,
-     "unlimited": 0,
+     "spender": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+     "approvers": 17,
+     "events": 25,
+     "unlimited": 7,
      "forAll": 0,
-     "tokens": 8,
+     "tokens": 7,
      "blocks": [
-      26645811,
-      26645929
+      26646113,
+      26646230
      ],
      "isContract": true,
-     "codeSize": 1005,
-     "priorHits": 136,
+     "codeSize": 2400,
+     "priorHits": 81,
+     "priorChecked": true,
+     "sweep": null,
+     "score": 0,
+     "reasons": [
+      "17 distinct approvers",
+      "7 tokens",
+      "ESTABLISHED — 81 approvals a day earlier"
+     ]
+    },
+    {
+     "spender": "0xa5619f0bbb5277babbfdedc6b1ee2cd002fcb5a2",
+     "approvers": 16,
+     "events": 42,
+     "unlimited": 21,
+     "forAll": 0,
+     "tokens": 7,
+     "blocks": [
+      26646115,
+      26646183
+     ],
+     "isContract": true,
+     "codeSize": 21259,
+     "priorHits": 4,
      "priorChecked": true,
      "sweep": null,
      "score": 0,
      "reasons": [
       "16 distinct approvers",
-      "8 tokens",
-      "ESTABLISHED — 136 approvals a day earlier"
+      "50% unlimited",
+      "7 tokens",
+      "ESTABLISHED — 4 approvals a day earlier"
      ]
     },
     {
-     "spender": "0x337685fdab40d39bd02028545a4ffa7d287cc3e2",
+     "spender": "0x6a000f20005980200259b80c5102003040001068",
      "approvers": 15,
-     "events": 24,
-     "unlimited": 3,
+     "events": 51,
+     "unlimited": 5,
      "forAll": 0,
-     "tokens": 7,
+     "tokens": 15,
      "blocks": [
-      26645816,
-      26645909
+      26646116,
+      26646231
      ],
      "isContract": true,
-     "codeSize": 8840,
-     "priorHits": 45,
+     "codeSize": 24562,
+     "priorHits": 88,
      "priorChecked": true,
      "sweep": null,
      "score": 0,
      "reasons": [
       "15 distinct approvers",
-      "7 tokens",
-      "ESTABLISHED — 45 approvals a day earlier"
+      "ESTABLISHED — 88 approvals a day earlier"
      ]
     },
     {
-     "spender": "0x28b5a0e9c621a5badaa536219b3a228c8168cf5d",
-     "approvers": 13,
-     "events": 26,
+     "spender": "0xf6e72db5454dd049d0788e411b06cfaf16853042",
+     "approvers": 14,
+     "events": 77,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 1,
+     "tokens": 2,
      "blocks": [
-      26645811,
-      26645924
+      26646111,
+      26646231
      ],
      "isContract": true,
-     "codeSize": 2175,
-     "priorHits": 54,
+     "codeSize": 8414,
+     "priorHits": 203,
      "priorChecked": true,
      "sweep": null,
      "score": 0,
      "reasons": [
-      "13 distinct approvers",
-      "ESTABLISHED — 54 approvals a day earlier"
+      "14 distinct approvers",
+      "ESTABLISHED — 203 approvals a day earlier"
      ]
     }
    ]
   },
   "base": {
-   "head": 71352435,
-   "from": 71351835,
-   "events": 2999,
+   "head": 71370435,
+   "from": 71369835,
+   "events": 2389,
    "missed": 0,
-   "spenders": 172,
+   "spenders": 155,
    "rows": [
     {
+     "spender": "0x215199f691cd1cc86ce7bbf803a8b9d9e79eb2e7",
+     "approvers": 13,
+     "events": 13,
+     "unlimited": 13,
+     "forAll": 0,
+     "tokens": 2,
+     "blocks": [
+      71370111,
+      71370428
+     ],
+     "isContract": true,
+     "codeSize": 8206,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 50,
+     "reasons": [
+      "13 distinct approvers",
+      "100% unlimited",
+      "history unread"
+     ]
+    },
+    {
      "spender": "0x365e345df9b1a25e90ac7c5892f3e62fe4cd6f86",
-     "approvers": 8,
-     "events": 8,
-     "unlimited": 8,
+     "approvers": 6,
+     "events": 6,
+     "unlimited": 6,
      "forAll": 0,
      "tokens": 1,
      "blocks": [
-      71351892,
-      71352392
+      71369897,
+      71370185
      ],
      "isContract": true,
      "codeSize": 23,
@@ -587,22 +609,46 @@
      "sweep": null,
      "score": 45,
      "reasons": [
-      "8 distinct approvers",
+      "6 distinct approvers",
       "100% unlimited",
       "tiny contract (23B)",
       "history unread"
      ]
     },
     {
+     "spender": "0xe264430807f0b62688420ac17faad06b3ed40873",
+     "approvers": 7,
+     "events": 11,
+     "unlimited": 11,
+     "forAll": 0,
+     "tokens": 4,
+     "blocks": [
+      71369859,
+      71370304
+     ],
+     "isContract": true,
+     "codeSize": 20535,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 43,
+     "reasons": [
+      "7 distinct approvers",
+      "100% unlimited",
+      "4 tokens",
+      "history unread"
+     ]
+    },
+    {
      "spender": "0x2e4bb66c8edd23cf8cbe71ab0519e14833e43b43",
      "approvers": 15,
-     "events": 23,
+     "events": 17,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 1,
      "blocks": [
-      71351879,
-      71352419
+      71369878,
+      71370430
      ],
      "isContract": true,
      "codeSize": 130,
@@ -617,38 +663,107 @@
      ]
     },
     {
-     "spender": "0x0fef9e88a7b76bcdbf451780c6774fe32965ee98",
-     "approvers": 13,
-     "events": 24,
+     "spender": "0x230ec639ae09b4cdea38b5665910e3b10f1b8eb8",
+     "approvers": 10,
+     "events": 10,
      "unlimited": 0,
-     "forAll": 1,
-     "tokens": 11,
+     "forAll": 0,
+     "tokens": 1,
      "blocks": [
-      71351845,
-      71352336
+      71369850,
+      71370413
      ],
      "isContract": true,
-     "codeSize": 22172,
+     "codeSize": 45,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 33,
+     "reasons": [
+      "10 distinct approvers",
+      "tiny contract (45B)",
+      "history unread"
+     ]
+    },
+    {
+     "spender": "0xb3f8bd762fa2a895ba8cd35142b7b82b8b413f76",
+     "approvers": 20,
+     "events": 48,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 4,
+     "blocks": [
+      71369952,
+      71370392
+     ],
+     "isContract": true,
+     "codeSize": 7342,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
      "score": 31,
      "reasons": [
-      "13 distinct approvers",
-      "11 tokens",
+      "20 distinct approvers",
+      "4 tokens",
+      "history unread"
+     ]
+    },
+    {
+     "spender": "0x5567954cd026cebfe486062cb75848e0f1c12e58",
+     "approvers": 14,
+     "events": 30,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 6,
+     "blocks": [
+      71369836,
+      71370435
+     ],
+     "isContract": true,
+     "codeSize": 13884,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 31,
+     "reasons": [
+      "14 distinct approvers",
+      "6 tokens",
+      "history unread"
+     ]
+    },
+    {
+     "spender": "0x9ee35bf1bd69a03c6f0393582030fce8bb93d418",
+     "approvers": 12,
+     "events": 23,
+     "unlimited": 3,
+     "forAll": 0,
+     "tokens": 8,
+     "blocks": [
+      71369836,
+      71370408
+     ],
+     "isContract": true,
+     "codeSize": 10060,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 31,
+     "reasons": [
+      "12 distinct approvers",
+      "8 tokens",
       "history unread"
      ]
     },
     {
      "spender": "0x2626664c2603336e57b271c5c0b26f421741e481",
-     "approvers": 11,
-     "events": 21,
-     "unlimited": 3,
+     "approvers": 12,
+     "events": 34,
+     "unlimited": 5,
      "forAll": 0,
-     "tokens": 7,
+     "tokens": 10,
      "blocks": [
-      71351856,
-      71352417
+      71369837,
+      71370432
      ],
      "isContract": true,
      "codeSize": 24497,
@@ -657,91 +772,69 @@
      "sweep": null,
      "score": 31,
      "reasons": [
-      "11 distinct approvers",
-      "7 tokens",
+      "12 distinct approvers",
+      "10 tokens",
       "history unread"
      ]
     },
     {
-     "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
-     "approvers": 11,
-     "events": 19,
-     "unlimited": 1,
+     "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+     "approvers": 10,
+     "events": 16,
+     "unlimited": 0,
      "forAll": 0,
-     "tokens": 3,
+     "tokens": 5,
      "blocks": [
-      71351896,
-      71352233
+      71369893,
+      71370412
      ],
      "isContract": true,
-     "codeSize": 5176,
+     "codeSize": 15623,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
      "score": 31,
      "reasons": [
-      "11 distinct approvers",
-      "3 tokens",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
-     "approvers": 21,
-     "events": 22,
-     "unlimited": 1,
-     "forAll": 0,
-     "tokens": 2,
-     "blocks": [
-      71351882,
-      71352407
-     ],
-     "isContract": true,
-     "codeSize": 8628,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 25,
-     "reasons": [
-      "21 distinct approvers",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0x9ee35bf1bd69a03c6f0393582030fce8bb93d418",
-     "approvers": 14,
-     "events": 38,
-     "unlimited": 1,
-     "forAll": 0,
-     "tokens": 17,
-     "blocks": [
-      71351853,
-      71352414
-     ],
-     "isContract": true,
-     "codeSize": 10060,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 25,
-     "reasons": [
-      "14 distinct approvers",
+      "10 distinct approvers",
+      "5 tokens",
       "history unread"
      ]
     },
     {
      "spender": "0xcaf560ff1df73ab51fdb5eedb834581cbc82611f",
-     "approvers": 10,
-     "events": 13,
+     "approvers": 15,
+     "events": 39,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 2,
      "blocks": [
-      71351843,
-      71352399
+      71369841,
+      71370410
      ],
      "isContract": true,
      "codeSize": 10599,
+     "priorHits": null,
+     "priorChecked": false,
+     "sweep": null,
+     "score": 25,
+     "reasons": [
+      "15 distinct approvers",
+      "history unread"
+     ]
+    },
+    {
+     "spender": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
+     "approvers": 10,
+     "events": 12,
+     "unlimited": 0,
+     "forAll": 0,
+     "tokens": 1,
+     "blocks": [
+      71369939,
+      71370424
+     ],
+     "isContract": true,
+     "codeSize": 8628,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
@@ -752,15 +845,15 @@
      ]
     },
     {
-     "spender": "0x74a30b3357121a822adb91a539f4b11b5fb7cb3f",
-     "approvers": 7,
+     "spender": "0x46a9dca72d78366571be583aa69c1dc16e6889fb",
+     "approvers": 8,
      "events": 15,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 1,
      "blocks": [
-      71351842,
-      71352413
+      71369974,
+      71370405
      ],
      "isContract": true,
      "codeSize": 45,
@@ -769,21 +862,21 @@
      "sweep": null,
      "score": 20,
      "reasons": [
-      "7 distinct approvers",
+      "8 distinct approvers",
       "tiny contract (45B)",
       "history unread"
      ]
     },
     {
-     "spender": "0x46a9dca72d78366571be583aa69c1dc16e6889fb",
-     "approvers": 6,
-     "events": 20,
+     "spender": "0x74a30b3357121a822adb91a539f4b11b5fb7cb3f",
+     "approvers": 5,
+     "events": 24,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 1,
      "blocks": [
-      71351835,
-      71352433
+      71369841,
+      71370402
      ],
      "isContract": true,
      "codeSize": 45,
@@ -792,67 +885,67 @@
      "sweep": null,
      "score": 20,
      "reasons": [
-      "6 distinct approvers",
+      "5 distinct approvers",
       "tiny contract (45B)",
       "history unread"
      ]
     },
     {
-     "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
-     "approvers": 9,
-     "events": 22,
+     "spender": "0x0fef9e88a7b76bcdbf451780c6774fe32965ee98",
+     "approvers": 8,
+     "events": 15,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 4,
+     "tokens": 8,
      "blocks": [
-      71351853,
-      71352420
+      71369858,
+      71370336
      ],
      "isContract": true,
-     "codeSize": 15623,
+     "codeSize": 22172,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
      "score": 18,
      "reasons": [
-      "9 distinct approvers",
-      "4 tokens",
+      "8 distinct approvers",
+      "8 tokens",
       "history unread"
      ]
     },
     {
-     "spender": "0xfb7ef66a7e61224dd6fcd0d7d9c3be5c8b049b9f",
-     "approvers": 6,
-     "events": 8,
+     "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+     "approvers": 8,
+     "events": 21,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 6,
      "blocks": [
-      71351949,
-      71352290
+      71369872,
+      71370406
      ],
      "isContract": true,
-     "codeSize": 12070,
+     "codeSize": 1009,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
      "score": 18,
      "reasons": [
-      "6 distinct approvers",
+      "8 distinct approvers",
       "6 tokens",
       "history unread"
      ]
     },
     {
      "spender": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
-     "approvers": 5,
-     "events": 5,
-     "unlimited": 1,
+     "approvers": 7,
+     "events": 7,
+     "unlimited": 3,
      "forAll": 0,
-     "tokens": 4,
+     "tokens": 6,
      "blocks": [
-      71351873,
-      71352333
+      71369867,
+      71370383
      ],
      "isContract": true,
      "codeSize": 17891,
@@ -861,44 +954,44 @@
      "sweep": null,
      "score": 18,
      "reasons": [
-      "5 distinct approvers",
-      "4 tokens",
+      "7 distinct approvers",
+      "6 tokens",
       "history unread"
      ]
     },
     {
-     "spender": "0x836b336fca26913176efc45a5a6e5e72cd7bd13b",
+     "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
      "approvers": 5,
-     "events": 9,
+     "events": 6,
      "unlimited": 0,
      "forAll": 0,
-     "tokens": 7,
+     "tokens": 4,
      "blocks": [
-      71351935,
-      71352346
+      71369896,
+      71370339
      ],
      "isContract": true,
-     "codeSize": 21998,
+     "codeSize": 5176,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
      "score": 18,
      "reasons": [
       "5 distinct approvers",
-      "7 tokens",
+      "4 tokens",
       "history unread"
      ]
     },
     {
      "spender": "0x4857db576ee0e45f10525ec59527bfd10beec60b",
-     "approvers": 28,
-     "events": 444,
-     "unlimited": 3,
+     "approvers": 30,
+     "events": 433,
+     "unlimited": 6,
      "forAll": 0,
-     "tokens": 34,
+     "tokens": 28,
      "blocks": [
-      71351835,
-      71352433
+      71369841,
+      71370426
      ],
      "isContract": true,
      "codeSize": 24516,
@@ -907,119 +1000,30 @@
      "sweep": null,
      "score": 15,
      "reasons": [
-      "28 distinct approvers",
-      "34 tokens — router-like spread",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0x66c4aa1fa656240acf941779272b6ba29038b432",
-     "approvers": 7,
-     "events": 59,
-     "unlimited": 0,
-     "forAll": 0,
-     "tokens": 2,
-     "blocks": [
-      71351835,
-      71352423
-     ],
-     "isContract": true,
-     "codeSize": 23866,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 12,
-     "reasons": [
-      "7 distinct approvers",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0xcaf22ce31298cf2bf1d152862f80216478ad7c67",
-     "approvers": 6,
-     "events": 6,
-     "unlimited": 0,
-     "forAll": 0,
-     "tokens": 1,
-     "blocks": [
-      71351913,
-      71352347
-     ],
-     "isContract": true,
-     "codeSize": 23759,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 12,
-     "reasons": [
-      "6 distinct approvers",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0x5567954cd026cebfe486062cb75848e0f1c12e58",
-     "approvers": 6,
-     "events": 8,
-     "unlimited": 0,
-     "forAll": 0,
-     "tokens": 2,
-     "blocks": [
-      71351959,
-      71352381
-     ],
-     "isContract": true,
-     "codeSize": 13884,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 12,
-     "reasons": [
-      "6 distinct approvers",
-      "history unread"
-     ]
-    },
-    {
-     "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
-     "approvers": 16,
-     "events": 88,
-     "unlimited": 8,
-     "forAll": 0,
-     "tokens": 28,
-     "blocks": [
-      71351835,
-      71352412
-     ],
-     "isContract": true,
-     "codeSize": 1009,
-     "priorHits": null,
-     "priorChecked": false,
-     "sweep": null,
-     "score": 0,
-     "reasons": [
-      "16 distinct approvers",
+      "30 distinct approvers",
       "28 tokens — router-like spread",
       "history unread"
      ]
     },
     {
-     "spender": "0xc7d81bda7d74e6eb38b5770cde9418aff9a726bd",
-     "approvers": 4,
-     "events": 11,
+     "spender": "0x66c4aa1fa656240acf941779272b6ba29038b432",
+     "approvers": 5,
+     "events": 40,
      "unlimited": 0,
      "forAll": 0,
      "tokens": 2,
      "blocks": [
-      71351835,
-      71352419
+      71369859,
+      71370426
      ],
      "isContract": true,
      "codeSize": 23866,
      "priorHits": null,
      "priorChecked": false,
      "sweep": null,
-     "score": 0,
+     "score": 12,
      "reasons": [
-      "4 distinct approvers",
+      "5 distinct approvers",
       "history unread"
      ]
     }
